@@ -15,7 +15,7 @@
     "Dozent",
     "IT-Berater"
   ],
-  "hero.desc": "Ich entwerfe und leite ereignisgesteuerte Banking-Systeme, und die Teams, die sie liefern. FinTech-fokussierter Software-Ingenieur mit über 5 Jahren Erfahrung im Aufbau skalierbarer, auditierbarer Plattformen.",
+  "hero.desc": "Ich entwerfe und leite ereignisgesteuerte Banking-Systeme, und die Teams, die sie liefern. FinTech-fokussierter Software-Ingenieur mit über 5 Jahren Erfahrung im Aufbau skalierbarer, auditierbarer Plattformen. Zuletzt habe ich SARA an die PI-SPI-Sofortzahlungsplattform der BCEAO angebunden.",
   "hero.viewProjects": "Projekte ansehen",
   "hero.downloadCV": "Lebenslauf herunterladen",
   "hero.getInTouch": "Kontakt aufnehmen",
@@ -124,6 +124,7 @@
   "pr.desc": "Jenseits der Architektur: die Integrationen, Pipelines und Testdisziplin, die Banksoftware auslieferbar halten.",
   "pr.c1.cat": "Integration · BCEAO PI-SPI",
   "pr.c1.title": "PI-SPI-Instant-Payment-Integration",
+  "pr.c1.why": "PI-SPI verbindet Banken, Mikrofinanzinstitute und E-Geld-Emittenten in den acht WAEMU-Ländern für Echtzeitzahlungen.",
   "pr.c1.desc": "Die Anbindung von SARA an PI-SPI, die Interoperabilitätsplattform der BCEAO für Sofortzahlungen, über den Partner Conecta. Ein Anti-Corruption-Adapter für Alias-Verwaltung, Überweisungen (Anfrage, Bestätigung, Status), BCEAO-QR-Codes und eingehende Callbacks. Hexagonal aufgebaut, mit idempotenten Schreibvorgängen, Audit-Trail jeder Bewegung und standardmäßig geschlossener Callback-Authentifizierung.",
   "pr.c2.cat": "DevOps · CI/CD",
   "pr.c2.title": "Pipeline v2: Deploy-only-Releases",
