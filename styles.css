@@ -218,6 +218,7 @@ nav {
 .cs-node .cs-s { fill: var(--text-2); font-family: var(--mono); font-size: 10px; text-anchor: middle; }
 .cs-edge text { fill: var(--text-3); font-family: var(--mono); font-size: 10px; text-anchor: start; }
 .cs-cap { margin-top: 0.85rem; font-family: var(--mono); font-size: 0.7rem; color: var(--text-3); text-align: center; }
+@media (min-width: 769px) { .cs-flip { grid-template-columns: 1fr 1.618fr; } .cs-flip .cs-diagram { order: -1; } }
 @media (max-width: 768px) { .cs-grid { grid-template-columns: 1fr; gap: 2.5rem; } .cs-diagram { position: static; } }
 .hero-badge {
   display: inline-flex; align-items: center; gap: 0.5rem;
@@ -682,7 +683,7 @@ footer span { color: var(--accent); }
 }
 .mobile-lang .lang-btn { font-size: 0.8rem; padding: 0.3rem 0.7rem; }
 /* ── ENGINEERING IN PRACTICE ── */
-.practice-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.practice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
 .practice-grid > .reveal { display: flex; }
 .pr-card {
   background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px;
@@ -690,13 +691,6 @@ footer span { color: var(--accent); }
 }
 .pr-card:hover { border-color: var(--border-accent); background: var(--bg-card-hover); }
 .pr-card .proj-title { margin-bottom: 0.8rem; }
-.pr-feature-wrap { grid-column: 1 / -1; }
-.pr-feature {
-  border-color: var(--border-accent);
-  background: linear-gradient(135deg, rgba(96,165,250,0.10), transparent 60%), var(--bg-card);
-}
-.pr-feature .proj-title { font-size: 1.35rem; }
-.pr-why { color: var(--accent-2); font-weight: 500; margin-bottom: 0.8rem; }
 .bars { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.1rem; }
 .bar-row { display: grid; grid-template-columns: 3.4rem 1fr 3.2rem; align-items: center; gap: 0.6rem; }
 .bar-lbl, .bar-val { font-family: var(--mono); font-size: 0.68rem; color: var(--text-3); }

@@ -451,6 +451,83 @@
   </div>
 </section>
 
+<!-- FEATURED CASE STUDY: PI-SPI -->
+<section id="case-study-pispi">
+  <div class="container">
+    <div class="reveal">
+      <div class="label" data-i18n="ps.label">// featured case study</div>
+      <h2 class="section-title" data-i18n="ps.title">PI-SPI Instant Payments</h2>
+      <div class="cs-badges">
+        <span class="cs-badge" data-i18n="ps.badge1">West Africa · WAEMU</span>
+        <span class="cs-badge" data-i18n="ps.badge2">Hexagonal · DDD</span>
+        <span class="cs-badge" data-i18n="ps.badge3">Payments Integration</span>
+      </div>
+    </div>
+    <div class="cs-grid cs-flip reveal">
+      <div class="cs-text">
+        <h3 class="cs-h" data-i18n="cs.challengeHead">The challenge</h3>
+        <p class="cs-p" data-i18n="ps.challenge">Connect SARA, Afriland First Bank's internet banking and payment hub, to PI-SPI, the BCEAO instant-payment interoperability platform linking banks, microfinance institutions and e-money issuers across the eight WAEMU countries. Every transfer must happen exactly once, every movement must be auditable, and no inbound callback can be trusted until it is verified.</p>
+        <h3 class="cs-h" data-i18n="cs.outcomeHead">My role &amp; outcome</h3>
+        <p class="cs-p" data-i18n="ps.outcome">I built the integration through the Conecta partner as an anti-corruption adapter in a hexagonal architecture, covering alias management, funds transfers (request, confirm, status), BCEAO QR codes and inbound callbacks. Writes are idempotent, every movement lands in an audit trail, and callback authentication fails closed. The partner's model stays at the edge, so SARA's domain does not change when the payment rail does.</p>
+        <div class="cs-tags">
+          <span class="tbadge">Spring Boot 4</span><span class="tbadge">PostgreSQL</span>
+          <span class="tbadge">PI-SPI</span><span class="tbadge">Conecta</span>
+          <span class="tbadge">Hexagonal / DDD</span><span class="tbadge">Idempotency</span>
+        </div>
+      </div>
+      <figure class="cs-diagram">
+        <svg viewBox="0 0 360 352" role="img" aria-label="Hexagonal PI-SPI integration: SARA channels call the transfer domain through a port, an anti-corruption adapter talks to the Conecta partner, which connects to the BCEAO PI-SPI platform; verified callbacks flow back to the adapter.">
+          <defs>
+            <marker id="psArrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6 Z" style="fill:var(--accent)"></path>
+            </marker>
+          </defs>
+          <g>
+            <rect x="80" y="8" width="200" height="46" rx="12" style="fill:var(--bg);stroke:var(--border-accent);stroke-width:1"></rect>
+            <text x="180" y="28" style="fill:var(--text);font-family:var(--sans);font-size:13px;font-weight:600;text-anchor:middle">SARA Channels</text>
+            <text x="180" y="43" style="fill:var(--text-2);font-family:var(--mono);font-size:10px;text-anchor:middle">Web · Mobile · Wallet</text>
+          </g>
+          <g>
+            <rect x="80" y="78" width="200" height="46" rx="12" style="fill:var(--bg);stroke:var(--border-accent);stroke-width:1"></rect>
+            <text x="180" y="98" style="fill:var(--text);font-family:var(--sans);font-size:13px;font-weight:600;text-anchor:middle">Transfer Domain</text>
+            <text x="180" y="113" style="fill:var(--text-2);font-family:var(--mono);font-size:10px;text-anchor:middle">Aliases · Transfers · QR</text>
+          </g>
+          <g>
+            <rect x="80" y="148" width="200" height="46" rx="12" style="fill:var(--bg);stroke:var(--accent);stroke-width:1.4"></rect>
+            <text x="180" y="168" style="fill:var(--text);font-family:var(--sans);font-size:13px;font-weight:600;text-anchor:middle">PI-SPI Adapter</text>
+            <text x="180" y="183" style="fill:var(--text-2);font-family:var(--mono);font-size:10px;text-anchor:middle">Anti-corruption layer</text>
+          </g>
+          <g>
+            <rect x="80" y="218" width="200" height="46" rx="12" style="fill:var(--bg);stroke:var(--border-accent);stroke-width:1"></rect>
+            <text x="180" y="238" style="fill:var(--text);font-family:var(--sans);font-size:13px;font-weight:600;text-anchor:middle">Conecta</text>
+            <text x="180" y="253" style="fill:var(--text-2);font-family:var(--mono);font-size:10px;text-anchor:middle">Partner gateway</text>
+          </g>
+          <g>
+            <rect x="80" y="288" width="200" height="46" rx="12" style="fill:var(--bg);stroke:var(--border-accent);stroke-width:1"></rect>
+            <text x="180" y="308" style="fill:var(--text);font-family:var(--sans);font-size:13px;font-weight:600;text-anchor:middle">PI-SPI · BCEAO</text>
+            <text x="180" y="323" style="fill:var(--text-2);font-family:var(--mono);font-size:10px;text-anchor:middle">8 WAEMU countries</text>
+          </g>
+          <g style="stroke:var(--accent);stroke-width:1.6" marker-end="url(#psArrow)">
+            <line x1="180" y1="54" x2="180" y2="76"></line>
+            <line x1="180" y1="124" x2="180" y2="146"></line>
+            <line x1="180" y1="194" x2="180" y2="216"></line>
+            <line x1="180" y1="264" x2="180" y2="286"></line>
+            <path d="M80,311 C28,311 28,171 78,171" style="fill:none"></path>
+          </g>
+          <g style="fill:var(--text-3);font-family:var(--mono);font-size:10px">
+            <text x="190" y="69">transfer</text>
+            <text x="190" y="139">port</text>
+            <text x="190" y="209">idempotent</text>
+            <text x="190" y="279">instant rail</text>
+            <text x="40" y="241" transform="rotate(-90 40 241)">callbacks</text>
+          </g>
+        </svg>
+        <figcaption class="cs-cap" data-i18n="ps.diagramCap">Hexagonal integration: the domain talks to a port, and the adapter translates to Conecta and PI-SPI.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ENGINEERING IN PRACTICE -->
 <section id="practice">
   <div class="container">
@@ -461,11 +538,10 @@
     </div>
     <div class="practice-grid">
 
-      <div class="reveal pr-feature-wrap" style="--d:0ms">
-        <article class="pr-card pr-feature">
+      <div class="reveal" style="--d:0ms">
+        <article class="pr-card">
           <div class="proj-cat" data-i18n="pr.c1.cat">Integration · BCEAO PI-SPI</div>
           <h3 class="proj-title" data-i18n="pr.c1.title">PI-SPI instant-payment integration</h3>
-          <p class="pr-why" data-i18n="pr.c1.why">PI-SPI connects banks, microfinance institutions and e-money issuers across the eight WAEMU countries for real-time payments.</p>
           <p class="proj-desc" data-i18n="pr.c1.desc">SARA's connection to PI-SPI, the BCEAO instant-payment interoperability platform, through the Conecta partner. An anti-corruption adapter covering alias management, funds transfers (request, confirm, status), BCEAO QR codes and inbound callbacks. Hexagonal by design, with idempotent writes, an audit trail of every movement, and fail-closed callback authentication.</p>
           <div class="proj-tags">
             <span class="ptag">PI-SPI</span><span class="ptag">Conecta</span>
