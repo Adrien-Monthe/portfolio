@@ -105,7 +105,13 @@ h3 { font-size: 30px; line-height: 1.2; font-weight: 600; letter-spacing: -0.015
 .row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; padding: 20px 0; border-top: 1px solid var(--rule); }
 .row:last-child { border-bottom: 1px solid var(--rule); }
 .row h3 { flex: 1 1 220px; font-size: 17px; line-height: 1.4; letter-spacing: 0; }
-.row > p:not(.mono) { flex: 3 1 360px; min-width: 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+.row > p:not(.mono), .row-body { flex: 3 1 360px; min-width: 0; }
+.row > p:not(.mono), .row-body p { font-size: 15px; line-height: 1.55; color: var(--body); }
+.row-body { display: flex; flex-direction: column; gap: 14px; }
+.row-img {
+  width: 100%; max-width: 360px; aspect-ratio: 16 / 9; object-fit: cover;
+  border: 1px solid var(--rule); border-radius: 2px; background: var(--tint);
+}
 .row > a, .row > p.mono { flex: 0 1 160px; font-size: 13px; }
 .row > a { display: flex; align-items: center; min-height: 44px; }
 
