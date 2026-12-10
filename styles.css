@@ -30,7 +30,7 @@ a:hover { color: var(--muted); }
 }
 
 /* Header */
-.site-header { border-bottom: 1px solid var(--rule); }
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--rule); }
 .header-row {
   padding-top: 14px; padding-bottom: 14px;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px;
@@ -44,6 +44,13 @@ a:hover { color: var(--muted); }
   font: inherit; font-size: 13px; color: var(--muted);
 }
 .lang button[aria-pressed="true"] { color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+html { scroll-padding-top: 88px; }
+@media (max-width: 720px) {
+  html { scroll-padding-top: 104px; }
+  .header-row { padding-top: 4px; padding-bottom: 4px; gap: 0 16px; }
+  .nav { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 20px; scrollbar-width: none; }
+  .nav a { white-space: nowrap; }
+}
 
 /* Hero */
 .hero { padding-top: 80px; padding-bottom: 80px; }
