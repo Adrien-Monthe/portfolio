@@ -243,6 +243,13 @@
       <div><h4 class="label fix" data-i18n="lbl.fix">Fix</h4><p data-i18n="pr3.fix">Idempotent writes, so a repeat changes nothing. An audit trail for every movement. Callback authentication that fails closed.</p></div>
     </div>
   </article>
+  <article class="problem">
+    <h3 data-i18n="pr4.title">Pull requests piled up waiting for review.</h3>
+    <div class="problem-facts">
+      <div><h4 class="label" data-i18n="lbl.cause">Cause</h4><p data-i18n="pr4.cause">Every pull request needed a human reviewer, so review became the bottleneck.</p></div>
+      <div><h4 class="label fix" data-i18n="lbl.fix">Fix</h4><p data-i18n="pr4.fix">Added scheduled jobs that run an automatic AI review on pull requests, so each one gets a first pass without waiting for a reviewer.</p></div>
+    </div>
+  </article>
 </section>
 
 <section id="experience" class="wrap section">
