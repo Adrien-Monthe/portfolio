@@ -28,6 +28,7 @@
     <a href="#top" class="brand">Adrien Monthe</a>
     <nav aria-label="Sections" class="nav">
       <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#problems" data-i18n="nav.problems">Problems solved</a>
       <a href="#experience" data-i18n="nav.experience">Experience</a>
       <a href="#background" data-i18n="nav.background">Background</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -55,7 +56,7 @@
       </div>
     </div>
     <aside aria-label="At a glance" class="glance">
-      <img src="me.JPG" alt="Adrien Monthe" class="portrait" width="120" height="120">
+      <img src="me.JPG" alt="Adrien Monthe" class="portrait" width="176" height="176">
       <dl class="glance-list">
         <div><dt class="label" data-i18n="glance.now">Now</dt><dd>SARA, Afriland First Bank</dd></div>
         <div><dt class="label" data-i18n="glance.before">Before</dt><dd data-i18n="glance.beforeV">Tech lead, PKFokam Research Center</dd></div>
@@ -151,63 +152,97 @@
 
 <section class="wrap section also">
   <div class="section-head"><h2 data-i18n="also.title">Also shipped</h2></div>
-  <div class="row">
-    <h3>SARA by Afriland First Bank</h3>
-    <div class="row-body">
-      <p data-i18n="also.sara">Internet banking and payment hub, live in three countries.</p>
-      <img class="row-img" src="https://afrilandfirstbankci.com/wp-content/uploads/2024/10/SARA1_resized-1.png" alt="SARA by Afriland First Bank" loading="lazy" onerror="this.remove()">
+  <div class="cards">
+    <article class="card">
+      <img class="card-img" src="https://afrilandfirstbankci.com/wp-content/uploads/2024/10/SARA1_resized-1.png" alt="SARA by Afriland First Bank" loading="lazy" onerror="this.remove()">
+      <div class="card-text">
+        <h3>SARA by Afriland First Bank</h3>
+        <p data-i18n="also.sara">Internet banking and payment hub, live in three countries.</p>
+      </div>
+      <a href="https://play.google.com/store/apps/details?id=com.icafbmobilebanking" class="mono">Google Play ↗</a>
+    </article>
+    <article class="card">
+      <img class="card-img" src="localizeur.jpg" alt="Localizeur mobile app, ranked directory of Cameroonian companies" loading="lazy">
+      <div class="card-text">
+        <h3>Localizeur</h3>
+        <p data-i18n="also.loc">A ranked, bilingual directory of Cameroonian companies, on the web and as a mobile app.</p>
+        <p class="mono muted">Laravel 12 · MySQL · Expo · TypeScript</p>
+      </div>
+      <a href="https://localizeur.com" class="mono">localizeur.com ↗</a>
+    </article>
+    <article class="card">
+      <img class="card-img" src="santeweb.jpg" alt="SanteWeb.ca, health-fair platform" loading="lazy">
+      <div class="card-text">
+        <h3>SanteWeb.ca</h3>
+        <p data-i18n="also.sante">Bilingual telehealth platform for community health fairs.</p>
+      </div>
+      <a href="https://santeweb.ca" class="mono">santeweb.ca ↗</a>
+    </article>
+    <article class="card">
+      <img class="card-img" src="stem.jpeg" alt="STEM workshop cohort, Girl Up program" loading="lazy">
+      <div class="card-text">
+        <h3 data-i18n="also.stem.title">STEM workshop platform</h3>
+        <p data-i18n="also.stem">Digital platform for Girl Up STEM workshops with coding exercises, project submissions, and mentorship matching for young women.</p>
+        <p class="mono muted" data-i18n="also.stem.cat">Social impact · EdTech</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-text">
+        <h3 data-i18n="also.health.title">Healthcare management platform</h3>
+        <p data-i18n="also.health">Full-stack patient management system with appointment scheduling, medical records, and real-time notifications via WebSockets.</p>
+        <p class="mono muted" data-i18n="also.health.cat">Healthcare</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-text">
+        <h3 data-i18n="also.ai.title">AI-powered analytics dashboard</h3>
+        <p data-i18n="also.ai">Business analytics platform with ML-driven insights, predictive modeling, and interactive data visualizations.</p>
+        <p class="mono muted" data-i18n="also.ai.cat">AI · Analytics</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-text">
+        <h3 data-i18n="also.lms.title">E-learning platform</h3>
+        <p data-i18n="also.lms">Interactive LMS with video courses, progress tracking, quizzes, and live student-instructor collaboration tools.</p>
+        <p class="mono muted" data-i18n="also.lms.cat">EdTech</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-text">
+        <h3 data-i18n="also.mobile.title">Mobile banking app</h3>
+        <p data-i18n="also.mobile">Cross-platform mobile banking application with biometric auth, real-time fund transfers, and transaction history.</p>
+        <p class="mono muted" data-i18n="also.mobile.cat">Mobile · FinTech</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="problems" class="wrap section">
+  <div class="section-head">
+    <h2 data-i18n="pr.title">Problems solved</h2>
+    <p class="mono muted" data-i18n="pr.sub">What was wrong, why, and what I changed</p>
+  </div>
+  <article class="problem">
+    <h3 data-i18n="pr1.title">The pipeline was green while tests were failing.</h3>
+    <div class="problem-facts">
+      <div><h4 class="label" data-i18n="lbl.cause">Cause</h4><p data-i18n="pr1.cause">One test-runner setting let failures through without failing the build.</p></div>
+      <div><h4 class="label fix" data-i18n="lbl.fix">Fix</h4><p data-i18n="pr1.fix">Traced it to that setting and corrected it. The suite is now layered: JUnit 5 and Mockito for units, Testcontainers for persistence, Cypress end to end.</p></div>
     </div>
-    <a href="https://play.google.com/store/apps/details?id=com.icafbmobilebanking" class="mono">Google Play ↗</a>
-  </div>
-  <div class="row">
-    <h3>Localizeur</h3>
-    <div class="row-body">
-      <p data-i18n="also.loc">A ranked, bilingual directory of Cameroonian companies: Laravel 12 web platform and an Expo mobile app.</p>
-      <img class="row-img" src="localizeur.jpg" alt="Localizeur mobile app, ranked directory of Cameroonian companies" loading="lazy">
+  </article>
+  <article class="problem">
+    <h3 data-i18n="pr2.title">A deploy took between 17 and 33 minutes.</h3>
+    <div class="problem-facts">
+      <div><h4 class="label" data-i18n="lbl.cause">Cause</h4><p data-i18n="pr2.cause">Every deploy rebuilt the service from scratch.</p></div>
+      <div><h4 class="label fix" data-i18n="lbl.fix">Fix</h4><p data-i18n="pr2.fix">Build once, deploy that build everywhere, and cache dependencies per project. Release push on the pilot went from 15 to 8 minutes; the template now runs on 18 Java services.</p></div>
     </div>
-    <a href="https://localizeur.com" class="mono">localizeur.com ↗</a>
-  </div>
-  <div class="row">
-    <h3>SanteWeb.ca</h3>
-    <div class="row-body">
-      <p data-i18n="also.sante">Bilingual telehealth platform for community health fairs.</p>
-      <img class="row-img" src="santeweb.jpg" alt="SanteWeb.ca, health-fair platform" loading="lazy">
+  </article>
+  <article class="problem">
+    <h3 data-i18n="pr3.title">A retried instant payment must never move money twice.</h3>
+    <div class="problem-facts">
+      <div><h4 class="label" data-i18n="lbl.cause">Cause</h4><p data-i18n="pr3.cause">Requests time out and get retried, and PI-SPI callbacks arrive from outside the bank.</p></div>
+      <div><h4 class="label fix" data-i18n="lbl.fix">Fix</h4><p data-i18n="pr3.fix">Idempotent writes, so a repeat changes nothing. An audit trail for every movement. Callback authentication that fails closed.</p></div>
     </div>
-    <a href="https://santeweb.ca" class="mono">santeweb.ca ↗</a>
-  </div>
-  <div class="row">
-    <h3 data-i18n="also.health.title">Healthcare management platform</h3>
-    <p data-i18n="also.health">Full-stack patient management system with appointment scheduling, medical records, and real-time notifications via WebSockets.</p>
-    <p class="mono muted" data-i18n="also.health.cat">Healthcare</p>
-  </div>
-  <div class="row">
-    <h3 data-i18n="also.ai.title">AI-powered analytics dashboard</h3>
-    <p data-i18n="also.ai">Business analytics platform with ML-driven insights, predictive modeling, and interactive data visualizations.</p>
-    <p class="mono muted" data-i18n="also.ai.cat">AI · Analytics</p>
-  </div>
-  <div class="row">
-    <h3 data-i18n="also.lms.title">E-learning platform</h3>
-    <p data-i18n="also.lms">Interactive LMS with video courses, progress tracking, quizzes, and live student-instructor collaboration tools.</p>
-    <p class="mono muted" data-i18n="also.lms.cat">EdTech</p>
-  </div>
-  <div class="row">
-    <h3 data-i18n="also.mobile.title">Mobile banking app</h3>
-    <p data-i18n="also.mobile">Cross-platform mobile banking application with biometric auth, real-time fund transfers, and transaction history.</p>
-    <p class="mono muted" data-i18n="also.mobile.cat">Mobile · FinTech</p>
-  </div>
-  <div class="row">
-    <h3 data-i18n="also.stem.title">STEM workshop platform</h3>
-    <div class="row-body">
-      <p data-i18n="also.stem">Digital platform for Girl Up STEM workshops with coding exercises, project submissions, and mentorship matching for young women.</p>
-      <img class="row-img" src="stem.jpeg" alt="STEM workshop cohort, Girl Up program" loading="lazy">
-    </div>
-    <p class="mono muted" data-i18n="also.stem.cat">Social impact · EdTech</p>
-  </div>
-  <div class="row">
-    <h3 data-i18n="also.testsTitle">Tests that tell the truth</h3>
-    <p data-i18n="also.tests">Found a green pipeline that was hiding failing tests and traced it to one test-runner setting. JUnit 5, Testcontainers, Cypress.</p>
-    <p class="mono muted" data-i18n="also.note">Engineering note</p>
-  </div>
+  </article>
 </section>
 
 <section id="experience" class="wrap section">
