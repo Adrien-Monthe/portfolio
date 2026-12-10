@@ -5,7 +5,7 @@
   "nav.background": "Parcours",
   "nav.contact": "Contact",
   "hero.eyebrow": "Ingénieur logiciel · Cameroun",
-  "hero.title": "Je construis des backends de paiement et de core banking pour les banques africaines.",
+  "hero.title": "Je construis des systèmes de paiement et de core banking pour les banques africaines.",
   "hero.desc": "Je suis ingénieur logiciel et responsable du programme SARA chez Afriland First Bank. Depuis un peu plus de cinq ans, je conçois des systèmes bancaires orientés événements et je dirige les équipes qui les construisent. Dernier projet en date : la connexion de SARA à PI-SPI, la plateforme de paiement instantané de la BCEAO.",
   "hero.email": "M'écrire",
   "hero.cv": "CV (PDF)",
@@ -106,6 +106,6 @@
   "bg.cred3": "Formations professionnelles Coursera, 2025",
   "bg.tools": "Boîte à outils",
   "contact.label": "Contact",
-  "contact.desc": "L'e-mail est le moyen le plus rapide de me joindre pour un sujet de paiements, de core banking ou un backend qui a besoin d'un lead.",
+  "contact.desc": "L'e-mail est le moyen le plus rapide de me joindre pour un sujet de paiements, de core banking ou un système qui a besoin d'un lead.",
   "contact.cv": "CV (PDF) ↗"
 }

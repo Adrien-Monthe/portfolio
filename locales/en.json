@@ -5,7 +5,7 @@
   "nav.background": "Background",
   "nav.contact": "Contact",
   "hero.eyebrow": "Software engineer · Cameroon",
-  "hero.title": "I build payment and core-banking backends for African banks.",
+  "hero.title": "I build payment and core-banking systems for African banks.",
   "hero.desc": "I'm the software engineer and program manager for SARA at Afriland First Bank. For a little over five years I've designed event-driven banking systems and led the teams that build them. Most recently: SARA's connection to PI-SPI, the BCEAO's instant-payment platform.",
   "hero.email": "Email me",
   "hero.cv": "CV (PDF)",
@@ -106,6 +106,6 @@
   "bg.cred3": "Coursera professional trainings, 2025",
   "bg.tools": "Toolbox",
   "contact.label": "Contact",
-  "contact.desc": "Email is the fastest way to reach me about payments, core banking or a backend that needs a lead.",
+  "contact.desc": "Email is the fastest way to reach me about payments, core banking or a system that needs a lead.",
   "contact.cv": "CV (PDF) ↗"
 }

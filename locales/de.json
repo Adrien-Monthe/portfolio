@@ -5,7 +5,7 @@
   "nav.background": "Werdegang",
   "nav.contact": "Kontakt",
   "hero.eyebrow": "Softwareentwickler · Kamerun",
-  "hero.title": "Ich baue Zahlungs- und Kernbanken-Backends für afrikanische Banken.",
+  "hero.title": "Ich baue Zahlungs- und Kernbankensysteme für afrikanische Banken.",
   "hero.desc": "Ich bin Softwareentwickler und Programmmanager für SARA bei der Afriland First Bank. Seit gut fünf Jahren entwerfe ich ereignisgesteuerte Bankensysteme und leite die Teams, die sie bauen. Zuletzt: die Anbindung von SARA an PI-SPI, die Sofortzahlungsplattform der BCEAO.",
   "hero.email": "E-Mail schreiben",
   "hero.cv": "Lebenslauf (PDF)",
@@ -106,6 +106,6 @@
   "bg.cred3": "Berufliche Weiterbildungen bei Coursera, 2025",
   "bg.tools": "Werkzeuge",
   "contact.label": "Kontakt",
-  "contact.desc": "Per E-Mail erreichen Sie mich am schnellsten, wenn es um Zahlungen, Kernbankensysteme oder ein Backend geht, das eine Leitung braucht.",
+  "contact.desc": "Per E-Mail erreichen Sie mich am schnellsten, wenn es um Zahlungen, Kernbankensysteme oder ein System geht, das eine Leitung braucht.",
   "contact.cv": "Lebenslauf (PDF) ↗"
 }
