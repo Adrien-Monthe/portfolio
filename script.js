@@ -1,5 +1,10 @@
 const LANGS = ['en', 'fr', 'de'];
 const cache = {};
+const CV = {
+  en: 'PKF%20Resume%20Steve%20Adrien%20Monthe.pdf',
+  fr: 'Adrien%20Monthe%20CV%20FR.pdf',
+  de: 'Adrien%20Monthe%20CV%20DE.pdf',
+};
 
 async function setLang(lang) {
   cache[lang] ??= await fetch(`locales/${lang}.json`).then(r => r.json());
@@ -13,6 +18,7 @@ async function setLang(lang) {
     if (t[el.dataset.i18nAria] !== undefined) el.setAttribute('aria-label', t[el.dataset.i18nAria]);
   });
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.querySelectorAll('[data-cv]').forEach(a => a.setAttribute('href', CV[lang]));
 }
 
 document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));

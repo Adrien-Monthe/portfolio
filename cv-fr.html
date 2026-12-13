@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Adrien Monthe | CV</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="cv.css">
+<!-- Prints to "Adrien Monthe CV FR.pdf" -->
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Adrien Monthe</h1>
+    <p class="tagline">Ingénieur logiciel · Systèmes de paiement et de core banking · Cameroun</p>
+  </div>
+  <div class="contact mono">
+    <a href="mailto:montheadrien@gmail.com">montheadrien@gmail.com</a><br>
+    <a href="tel:+237699787494">+237 699 787 494</a><br>
+    <a href="https://adrien-monthe.github.io/portfolio/">adrien-monthe.github.io/portfolio</a><br>
+    <a href="https://linkedin.com/in/adrien-monthe">linkedin.com/in/adrien-monthe</a><br>
+    <a href="https://github.com/Adrien-Monthe">github.com/Adrien-Monthe</a>
+  </div>
+</header>
+
+<section>
+  <h2>Profil</h2>
+  <p class="summary">Je construis des systèmes de paiement et de core banking pour les banques africaines. Je suis ingénieur logiciel et responsable du programme SARA chez Afriland First Bank. Depuis un peu plus de cinq ans, je conçois des systèmes bancaires orientés événements et je dirige les équipes qui les construisent. Dernier projet en date : la connexion de SARA à PI-SPI, la plateforme de paiement instantané de la BCEAO.</p>
+</section>
+
+<section>
+  <h2>Expérience</h2>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Afriland First Bank <span>· Ingénieur logiciel et responsable de programme, SARA</span></h3><p class="when mono muted">Avr. 2026 – aujourd'hui</p></div>
+    <ul>
+      <li>Ingénieur logiciel et responsable du programme SARA, la plateforme de banque en ligne et hub de paiement d'Afriland, en service dans trois pays.</li>
+      <li>Conception et réalisation de la connexion de SARA à PI-SPI, la plateforme de paiement instantané de la BCEAO pour les huit pays de l'UEMOA, via la passerelle partenaire Conecta : gestion des alias, virements (demande, confirmation, statut), QR codes BCEAO et callbacks entrants.</li>
+      <li>Un adaptateur anti-corruption garde le modèle de PI-SPI hors de celui de SARA. Les écritures sont idempotentes, pour qu'un paiement relancé ne débite jamais deux fois ; chaque mouvement a sa piste d'audit, et l'authentification des callbacks échoue fermée.</li>
+    </ul>
+    <p class="stack mono">Spring Boot 4 · PostgreSQL · Hexagonal / DDD</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PKFokam Research Center <span>· Ingénieur logiciel et tech lead, puis analyste métier et Scrum master</span></h3><p class="when mono muted">Août 2023 – mars 2026</p></div>
+    <ul>
+      <li>Tech lead d'un core banking multi-tenant bâti autour des événements : CQRS avec event sourcing sur Axon Server, RabbitMQ entre les services. Les modèles de lecture sont projetés en temps réel et l'event store sert de piste d'audit.</li>
+      <li>Direction d'une équipe pluridisciplinaire (backend, frontend, QA, BA) : planification des tâches, revues de code et standards techniques.</li>
+      <li>Repéré un pipeline vert qui cachait des tests en échec, remonté la cause jusqu'à un seul réglage du test runner et corrigé. Suite de tests en couches : JUnit 5 et Mockito pour les tests unitaires, Testcontainers pour la persistance, Cypress de bout en bout.</li>
+      <li>Traduction des besoins métier en user stories, critères d'acceptation et processus ; animation de la planification, des revues et des rétrospectives en tant que Scrum master.</li>
+    </ul>
+    <p class="stack mono">Java 17 / 21 · Spring Boot 3 · NestJS · Axon Server · RabbitMQ · WebSockets · Cypress · Jira · Confluence</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PKFokam Institute of Excellence <span>· Enseignant</span></h3><p class="when mono muted">Août 2025 – aujourd'hui</p></div>
+    <ul>
+      <li>Enseignement de l'informatique en licence : cours, travaux dirigés, supports et évaluations, et encadrement de projets pratiques.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>ECIMA Consulting <span>· Ingénieur logiciel</span></h3><p class="when mono muted">Avr. 2022 – août 2023</p></div>
+    <ul>
+      <li>Développement et maintenance d'applications web pour des clients, du recueil des besoins à la livraison, y compris l'optimisation des performances et les tests multi-navigateurs.</li>
+    </ul>
+    <p class="stack mono">Angular · Django · JavaScript · Git · Bitbucket · Jira</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Girl Up <span>· Formateur bénévole</span></h3><p class="when mono muted">Déc. 2022 – août 2023</p></div>
+    <ul>
+      <li>Conception et animation d'ateliers pratiques de STEM et de programmation pour plus de 50 jeunes femmes.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PERFITCOM <span>· Consultant IT</span></h3><p class="when mono muted">Janv. 2021 – avr. 2022</p></div>
+    <ul>
+      <li>Déploiement de Microsoft 365 chez des clients, gestion de l'infrastructure, du contrôle d'accès, des sauvegardes et de la reprise, et formation des utilisateurs.</li>
+    </ul>
+    <p class="stack mono">Microsoft 365 · Windows Server · Active Directory · Azure</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Afriland First Bank Cameroun <span>· Stagiaire IT</span></h3><p class="when mono muted">Juil. – sept. 2018</p></div>
+    <ul>
+      <li>Étude de faisabilité de l'IA dans les opérations bancaires ; rapport repris par l'équipe IT dans ses discussions technologiques ultérieures.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Problèmes résolus</h2>
+  <div class="grid">
+    <p><b>Déploiements lents.</b> Chaque déploiement reconstruisait le service et prenait de 17 à 33 minutes. Pipeline v2 construit une seule fois puis ne fait que déployer ce build, avec un cache de dépendances par projet : une release sur le service pilote est passée de 15 à 8 minutes, et le template tourne désormais sur 18 services Java.</p>
+    <p><b>Goulot de la revue de code.</b> Chaque pull request attendait un relecteur humain. Mise en place de jobs planifiés qui lancent une revue automatique par IA sur les pull requests, pour que chacune ait une première relecture sans attendre.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Parcours</h2>
+  <div class="cols">
+    <div>
+      <p class="mono muted">Formation</p>
+      <ul>
+        <li>Master en ingénierie, Douala Institute of Technology, 2022</li>
+        <li>Licence en informatique, University of the People, 2022</li>
+        <li>Licence en ingénierie, Douala Institute of Technology, 2020</li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono muted">Certifications</p>
+      <ul>
+        <li>Professional Scrum Master II, 2023</li>
+        <li>Network Security Expert 3, 2022</li>
+        <li>Formations professionnelles Coursera, 2025</li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono muted">Boîte à outils</p>
+      <ul class="mono">
+        <li>Java · Spring Boot · NestJS · Python / Django · RabbitMQ · PostgreSQL</li>
+        <li>TypeScript · Angular · React Native</li>
+        <li>Docker · GitLab CI · Cypress</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

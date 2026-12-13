@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Adrien Monthe | Lebenslauf</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="cv.css">
+<!-- Prints to "Adrien Monthe CV DE.pdf" -->
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Adrien Monthe</h1>
+    <p class="tagline">Softwareentwickler · Zahlungs- und Kernbankensysteme · Kamerun</p>
+  </div>
+  <div class="contact mono">
+    <a href="mailto:montheadrien@gmail.com">montheadrien@gmail.com</a><br>
+    <a href="tel:+237699787494">+237 699 787 494</a><br>
+    <a href="https://adrien-monthe.github.io/portfolio/">adrien-monthe.github.io/portfolio</a><br>
+    <a href="https://linkedin.com/in/adrien-monthe">linkedin.com/in/adrien-monthe</a><br>
+    <a href="https://github.com/Adrien-Monthe">github.com/Adrien-Monthe</a>
+  </div>
+</header>
+
+<section>
+  <h2>Profil</h2>
+  <p class="summary">Ich baue Zahlungs- und Kernbankensysteme für afrikanische Banken. Ich bin Softwareentwickler und Programmmanager für SARA bei der Afriland First Bank. Seit gut fünf Jahren entwerfe ich ereignisgesteuerte Bankensysteme und leite die Teams, die sie bauen. Zuletzt: die Anbindung von SARA an PI-SPI, die Sofortzahlungsplattform der BCEAO.</p>
+</section>
+
+<section>
+  <h2>Berufserfahrung</h2>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Afriland First Bank <span>· Softwareentwickler und Programmmanager, SARA</span></h3><p class="when mono muted">Apr. 2026 – heute</p></div>
+    <ul>
+      <li>Softwareentwickler und Programmmanager für SARA, Afrilands Internetbanking und Zahlungsdrehscheibe, live in drei Ländern.</li>
+      <li>Anbindung von SARA an PI-SPI, die Sofortzahlungsplattform der BCEAO für die acht UEMOA-Länder, über das Partner-Gateway Conecta entworfen und gebaut: Alias-Verwaltung, Überweisungen (Anfrage, Bestätigung, Status), BCEAO-QR-Codes und eingehende Callbacks.</li>
+      <li>Ein Anti-Corruption-Adapter hält das Modell von PI-SPI aus dem von SARA heraus. Schreibvorgänge sind idempotent, sodass eine wiederholte Zahlung nie zweimal Geld bewegt; jede Buchung hat einen Audit-Trail, und die Callback-Authentifizierung schlägt im Zweifel geschlossen fehl.</li>
+    </ul>
+    <p class="stack mono">Spring Boot 4 · PostgreSQL · Hexagonal / DDD</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PKFokam Research Center <span>· Softwareentwickler und Tech Lead, dann Business Analyst und Scrum Master</span></h3><p class="when mono muted">Aug. 2023 – März 2026</p></div>
+    <ul>
+      <li>Tech Lead eines mandantenfähigen, ereignisbasierten Kernbankensystems: CQRS mit Event Sourcing auf Axon Server, RabbitMQ zwischen den Services. Lesemodelle werden in Echtzeit projiziert, und der Event Store ist der Audit-Trail.</li>
+      <li>Leitung eines funktionsübergreifenden Teams (Backend, Frontend, QA, BA): Aufgabenplanung, Code-Reviews und technische Standards.</li>
+      <li>Eine grüne Pipeline entdeckt, die fehlschlagende Tests verbarg, die Ursache auf eine einzige Test-Runner-Einstellung zurückgeführt und behoben. Geschichtete Testsuite: JUnit 5 und Mockito für Unit-Tests, Testcontainers für die Persistenz, Cypress End-to-End.</li>
+      <li>Fachliche Anforderungen in User Stories, Akzeptanzkriterien und Prozessabläufe übersetzt; Planning, Reviews und Retrospektiven als Scrum Master moderiert.</li>
+    </ul>
+    <p class="stack mono">Java 17 / 21 · Spring Boot 3 · NestJS · Axon Server · RabbitMQ · WebSockets · Cypress · Jira · Confluence</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PKFokam Institute of Excellence <span>· Dozent</span></h3><p class="when mono muted">Aug. 2025 – heute</p></div>
+    <ul>
+      <li>Lehre in Informatik für Bachelorstudierende: Vorlesungen, Übungen, Kursmaterial und Prüfungen sowie Betreuung praktischer Projekte.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>ECIMA Consulting <span>· Softwareentwickler</span></h3><p class="when mono muted">Apr. 2022 – Aug. 2023</p></div>
+    <ul>
+      <li>Webanwendungen für Kunden entwickelt und gepflegt, von der Anforderungsaufnahme bis zur Auslieferung, einschließlich Performance-Optimierung und Browser-übergreifender Tests.</li>
+    </ul>
+    <p class="stack mono">Angular · Django · JavaScript · Git · Bitbucket · Jira</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Girl Up <span>· Ehrenamtlicher Trainer</span></h3><p class="when mono muted">Dez. 2022 – Aug. 2023</p></div>
+    <ul>
+      <li>Praxisnahe MINT- und Programmier-Workshops für über 50 junge Frauen entworfen und geleitet.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PERFITCOM <span>· IT-Berater</span></h3><p class="when mono muted">Jan. 2021 – Apr. 2022</p></div>
+    <ul>
+      <li>Microsoft 365 bei Kunden eingeführt, Infrastruktur, Zutrittskontrolle sowie Datensicherung und Wiederherstellung betreut und Anwender geschult.</li>
+    </ul>
+    <p class="stack mono">Microsoft 365 · Windows Server · Active Directory · Azure</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Afriland First Bank Cameroon <span>· IT-Praktikant</span></h3><p class="when mono muted">Juli – Sept. 2018</p></div>
+    <ul>
+      <li>Machbarkeit von KI im Bankbetrieb untersucht; der Bericht diente dem IT-Team als Grundlage für spätere Technologiediskussionen.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Gelöste Probleme</h2>
+  <div class="grid">
+    <p><b>Langsame Deployments.</b> Jedes Deployment baute den Service neu und dauerte 17 bis 33 Minuten. Pipeline v2 baut einmal und rollt danach nur noch diesen Build aus, mit einem Abhängigkeits-Cache pro Projekt: ein Release auf dem Pilot-Service ging von 15 auf 8 Minuten, und das Template läuft jetzt auf 18 Java-Services.</p>
+    <p><b>Review-Engpass.</b> Jeder Pull Request wartete auf einen menschlichen Reviewer. Geplante Jobs eingerichtet, die ein automatisches KI-Review auf Pull Requests ausführen, sodass jeder ohne Wartezeit eine erste Prüfung bekommt.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Werdegang</h2>
+  <div class="cols">
+    <div>
+      <p class="mono muted">Ausbildung</p>
+      <ul>
+        <li>Master of Engineering, Douala Institute of Technology, 2022</li>
+        <li>BSc Informatik, University of the People, 2022</li>
+        <li>Bachelor of Engineering, Douala Institute of Technology, 2020</li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono muted">Zertifikate</p>
+      <ul>
+        <li>Professional Scrum Master II, 2023</li>
+        <li>Network Security Expert 3, 2022</li>
+        <li>Berufliche Weiterbildungen bei Coursera, 2025</li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono muted">Werkzeuge</p>
+      <ul class="mono">
+        <li>Java · Spring Boot · NestJS · Python / Django · RabbitMQ · PostgreSQL</li>
+        <li>TypeScript · Angular · React Native</li>
+        <li>Docker · GitLab CI · Cypress</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
