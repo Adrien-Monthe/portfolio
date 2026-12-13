@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Adrien Monthe | CV</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<!-- Source of "PKF Resume Steve Adrien Monthe.pdf". Regenerate with:
+     chrome --headless --no-pdf-header-footer --print-to-pdf="PKF Resume Steve Adrien Monthe.pdf" cv.html -->
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 9.6pt/1.45 'IBM Plex Sans', Arial, sans-serif; color: #14171A; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  @media screen { body { max-width: 210mm; margin: 24px auto; padding: 14mm 16mm; background: #fff; box-shadow: 0 0 0 1px #D5D8D2; } html { background: #F4F5F2; } }
+  h1, h2, h3, p, ul { margin: 0; }
+  a { color: inherit; text-decoration: none; }
+  .mono { font-family: 'IBM Plex Mono', Menlo, monospace; }
+  .muted { color: #5B6168; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 10px; border-bottom: 2px solid #14171A; }
+  h1 { font-size: 22pt; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; }
+  .tagline { margin-top: 4px; font-size: 10.5pt; color: #33383D; }
+  .contact { text-align: right; font-size: 8.4pt; line-height: 1.6; }
+  section { margin-top: 14px; }
+  h2 { font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 8.4pt; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: #0B6B4F; padding-bottom: 4px; border-bottom: 1px solid #D5D8D2; margin-bottom: 8px; }
+  .summary { color: #33383D; }
+  .entry { margin-bottom: 10px; break-inside: avoid; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  h3 { font-size: 10.2pt; font-weight: 600; }
+  h3 span { font-weight: 400; color: #33383D; }
+  .when { font-size: 8.4pt; white-space: nowrap; }
+  ul { padding-left: 14px; margin-top: 3px; }
+  li { margin-bottom: 2px; }
+  .stack { margin-top: 3px; font-size: 8.2pt; color: #5B6168; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+  .grid p b { font-weight: 600; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  .cols ul { list-style: none; padding: 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Adrien Monthe</h1>
+    <p class="tagline">Software engineer · Payment and core-banking systems · Cameroon</p>
+  </div>
+  <div class="contact mono">
+    <a href="mailto:montheadrien@gmail.com">montheadrien@gmail.com</a><br>
+    <a href="tel:+237699787494">+237 699 787 494</a><br>
+    <a href="https://adrien-monthe.github.io/portfolio/">adrien-monthe.github.io/portfolio</a><br>
+    <a href="https://linkedin.com/in/adrien-monthe">linkedin.com/in/adrien-monthe</a><br><a href="https://github.com/Adrien-Monthe">github.com/Adrien-Monthe</a>
+  </div>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p class="summary">I build payment and core-banking systems for African banks. I'm the software engineer and program manager for SARA at Afriland First Bank. For a little over five years I've designed event-driven banking systems and led the teams that build them. Most recently: SARA's connection to PI-SPI, the BCEAO's instant-payment platform.</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Afriland First Bank <span>· Software engineer and program manager, SARA</span></h3><p class="when mono muted">Apr 2026 – now</p></div>
+    <ul>
+      <li>Software engineer and program manager for SARA, Afriland's internet banking and payment hub, live in three countries.</li>
+      <li>Designed and built SARA's connection to PI-SPI, the BCEAO's instant-payment platform for the eight UEMOA countries, through the partner gateway Conecta: alias management, transfers (request, confirm, status), BCEAO QR codes and inbound callbacks.</li>
+      <li>An anti-corruption adapter keeps PI-SPI's model out of SARA's. Writes are idempotent so a retried payment never moves money twice, every movement has an audit trail, and callback authentication fails closed.</li>
+    </ul>
+    <p class="stack mono">Spring Boot 4 · PostgreSQL · Hexagonal / DDD</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PKFokam Research Center <span>· Software engineer and tech lead, then business analyst and Scrum master</span></h3><p class="when mono muted">Aug 2023 – Mar 2026</p></div>
+    <ul>
+      <li>Tech lead on a multi-tenant core banking system built around events: CQRS with event sourcing on Axon Server, RabbitMQ between services. Read models are projected in real time and the event store is the audit trail.</li>
+      <li>Led a cross-functional team (backend, frontend, QA, BA), owning task planning, code reviews and technical standards.</li>
+      <li>Found a green pipeline that was hiding failing tests, traced it to one test-runner setting and fixed it. Layered the suite: JUnit 5 and Mockito for units, Testcontainers for persistence, Cypress end to end.</li>
+      <li>Turned business needs into user stories, acceptance criteria and process flows; ran planning, reviews and retrospectives as Scrum master.</li>
+    </ul>
+    <p class="stack mono">Java 17 / 21 · Spring Boot 3 · NestJS · Axon Server · RabbitMQ · WebSockets · Cypress · Jira · Confluence</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PKFokam Institute of Excellence <span>· Lecturer</span></h3><p class="when mono muted">Aug 2025 – now</p></div>
+    <ul>
+      <li>Teach undergraduate computer science: lectures, tutorials, course materials and assessments, and guidance on practical projects.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>ECIMA Consulting <span>· Software engineer</span></h3><p class="when mono muted">Apr 2022 – Aug 2023</p></div>
+    <ul>
+      <li>Built and maintained client web applications from requirements to delivery, including performance work and cross-browser testing.</li>
+    </ul>
+    <p class="stack mono">Angular · Django · JavaScript · Git · Bitbucket · Jira</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Girl Up <span>· Volunteer trainer</span></h3><p class="when mono muted">Dec 2022 – Aug 2023</p></div>
+    <ul>
+      <li>Designed and ran hands-on STEM and coding workshops for more than 50 young women.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>PERFITCOM <span>· IT consultant</span></h3><p class="when mono muted">Jan 2021 – Apr 2022</p></div>
+    <ul>
+      <li>Deployed Microsoft 365 across client organisations, managed infrastructure, access control, backup and recovery, and trained users.</li>
+    </ul>
+    <p class="stack mono">Microsoft 365 · Windows Server · Active Directory · Azure</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><h3>Afriland First Bank Cameroon <span>· IT intern</span></h3><p class="when mono muted">Jul – Sep 2018</p></div>
+    <ul>
+      <li>Researched the feasibility of AI in banking operations and wrote the report the IT team used in later technology discussions.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Problems solved</h2>
+  <div class="grid">
+    <p><b>Slow deploys.</b> Each deploy rebuilt the service and took 17 to 33 minutes. Pipeline v2 builds once and only deploys that build, with a dependency cache per project: release push on the pilot went from 15 to 8 minutes, and the template now runs on 18 Java services.</p>
+    <p><b>Review bottleneck.</b> Every pull request waited for a human reviewer. Added scheduled jobs that run an automatic AI review on pull requests, so each one gets a first pass without waiting.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Background</h2>
+  <div class="cols">
+    <div>
+      <p class="mono muted" style="font-size:8pt;margin-bottom:3px">EDUCATION</p>
+      <ul>
+        <li>Master of Engineering, Douala Institute of Technology, 2022</li>
+        <li>BSc Computer Science, University of the People, 2022</li>
+        <li>Bachelor of Engineering, Douala Institute of Technology, 2020</li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono muted" style="font-size:8pt;margin-bottom:3px">CREDENTIALS</p>
+      <ul>
+        <li>Professional Scrum Master II, 2023</li>
+        <li>Network Security Expert 3, 2022</li>
+        <li>Coursera professional trainings, 2025</li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono muted" style="font-size:8pt;margin-bottom:3px">TOOLBOX</p>
+      <ul class="mono" style="font-size:8.2pt">
+        <li>Java · Spring Boot · NestJS · Python / Django · RabbitMQ · PostgreSQL</li>
+        <li>TypeScript · Angular · React Native</li>
+        <li>Docker · GitLab CI · Cypress</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
